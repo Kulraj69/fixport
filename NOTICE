@@ -1,0 +1,1 @@
+Third-party notice: legacy_src/BeautifulSoup.py is Beautiful Soup 3.2.2 (c) Leonard Richardson, BSD-style license, reproduced in its header. ported_bs.py is a derivative of it and keeps that license. The fixport tool code is Apache-2.0 (see LICENSE).

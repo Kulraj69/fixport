@@ -1,0 +1,1040 @@
+{
+ "units": [
+  {
+   "unit": "shell:PageElement",
+   "attempt": 0,
+   "status": "empty_shell",
+   "detail": "",
+   "code_chars": 0,
+   "credits": 404.0
+  },
+  {
+   "unit": "shell:PageElement",
+   "attempt": 1,
+   "status": "empty_shell",
+   "detail": "",
+   "code_chars": 0,
+   "credits": 806.0
+  },
+  {
+   "unit": "shell:PageElement",
+   "attempt": 2,
+   "status": "test_fail",
+   "detail": "fails 1->68: 68 failed in 0.09s",
+   "code_chars": 495,
+   "credits": 1357.0
+  },
+  {
+   "unit": "shell:PageElement",
+   "attempt": -1,
+   "status": "gave_up",
+   "detail": "",
+   "code_chars": 0,
+   "credits": 1357.0
+  },
+  {
+   "unit": "shell:NavigableString",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 49,
+   "credits": 1504.0
+  },
+  {
+   "unit": "shell:CData",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 38,
+   "credits": 1580.0
+  },
+  {
+   "unit": "shell:ProcessingInstruction",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 54,
+   "credits": 1722.0
+  },
+  {
+   "unit": "shell:Comment",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 40,
+   "credits": 1791.0
+  },
+  {
+   "unit": "shell:Declaration",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 44,
+   "credits": 1869.0
+  },
+  {
+   "unit": "shell:Tag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 95,
+   "credits": 2009.0
+  },
+  {
+   "unit": "shell:ResultSet",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 117,
+   "credits": 2069.0
+  },
+  {
+   "unit": "shell:SoupStrainer",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 107,
+   "credits": 2162.0
+  },
+  {
+   "unit": "shell:BeautifulStoneSoup",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 1200,
+   "credits": 2586.0
+  },
+  {
+   "unit": "shell:BeautifulSoup",
+   "attempt": 0,
+   "status": "import_error",
+   "detail": "NameError: name 'buildTagMap' is not defined",
+   "code_chars": 2109,
+   "credits": 2836.0
+  },
+  {
+   "unit": "shell:BeautifulSoup",
+   "attempt": 1,
+   "status": "import_error",
+   "detail": "NameError: name 'buildTagMap' is not defined",
+   "code_chars": 2109,
+   "credits": 3193.0
+  },
+  {
+   "unit": "shell:BeautifulSoup",
+   "attempt": 2,
+   "status": "import_error",
+   "detail": "NameError: name 'buildTagMap' is not defined",
+   "code_chars": 2109,
+   "credits": 3449.0
+  },
+  {
+   "unit": "shell:BeautifulSoup",
+   "attempt": -1,
+   "status": "gave_up",
+   "detail": "",
+   "code_chars": 0,
+   "credits": 3449.0
+  },
+  {
+   "unit": "shell:UnicodeDammit",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 339,
+   "credits": 3640.0
+  },
+  {
+   "unit": "method:PageElement._invert",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 4040.0
+  },
+  {
+   "unit": "method:PageElement.setup",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 453,
+   "credits": 4112.0
+  },
+  {
+   "unit": "method:PageElement.replaceWith",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 606,
+   "credits": 4182.0
+  },
+  {
+   "unit": "method:PageElement.replaceWithChildren",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 291,
+   "credits": 4257.0
+  },
+  {
+   "unit": "method:PageElement.extract",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 980,
+   "credits": 4334.0
+  },
+  {
+   "unit": "method:PageElement._lastRecursiveChild",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 263,
+   "credits": 4395.0
+  },
+  {
+   "unit": "method:PageElement.insert",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 2383,
+   "credits": 4679.0
+  },
+  {
+   "unit": "method:PageElement.append",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 132,
+   "credits": 4727.0
+  },
+  {
+   "unit": "method:PageElement.findNext",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 258,
+   "credits": 4785.0
+  },
+  {
+   "unit": "method:PageElement.findAllNext",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 323,
+   "credits": 4849.0
+  },
+  {
+   "unit": "method:PageElement.findNextSibling",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 316,
+   "credits": 4920.0
+  },
+  {
+   "unit": "method:PageElement.findNextSiblings",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 355,
+   "credits": 4991.0
+  },
+  {
+   "unit": "method:PageElement.findPrevious",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 267,
+   "credits": 5040.0
+  },
+  {
+   "unit": "method:PageElement.findAllPrevious",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 334,
+   "credits": 5096.0
+  },
+  {
+   "unit": "method:PageElement.findPreviousSibling",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 309,
+   "credits": 5161.0
+  },
+  {
+   "unit": "method:PageElement.findPreviousSiblings",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 348,
+   "credits": 5215.0
+  },
+  {
+   "unit": "method:PageElement.findParent",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 364,
+   "credits": 5268.0
+  },
+  {
+   "unit": "method:PageElement.findParents",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 267,
+   "credits": 5323.0
+  },
+  {
+   "unit": "method:PageElement._findOne",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 156,
+   "credits": 5371.0
+  },
+  {
+   "unit": "method:PageElement._findAll",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 1361,
+   "credits": 5544.0
+  },
+  {
+   "unit": "method:PageElement.nextGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 113,
+   "credits": 5602.0
+  },
+  {
+   "unit": "method:PageElement.nextSiblingGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 127,
+   "credits": 5644.0
+  },
+  {
+   "unit": "method:PageElement.previousGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 121,
+   "credits": 5700.0
+  },
+  {
+   "unit": "method:PageElement.previousSiblingGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 135,
+   "credits": 5792.0
+  },
+  {
+   "unit": "method:PageElement.parentGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 117,
+   "credits": 5872.0
+  },
+  {
+   "unit": "method:PageElement.substituteEncoding",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 144,
+   "credits": 5920.0
+  },
+  {
+   "unit": "method:PageElement.toEncoding",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 6317.0
+  },
+  {
+   "unit": "method:PageElement._sub_entity",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 226,
+   "credits": 6424.0
+  },
+  {
+   "unit": "method:NavigableString.__new__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 446,
+   "credits": 6516.0
+  },
+  {
+   "unit": "method:NavigableString.__getnewargs__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 73,
+   "credits": 6567.0
+  },
+  {
+   "unit": "method:NavigableString.__getattr__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 384,
+   "credits": 6620.0
+  },
+  {
+   "unit": "method:NavigableString.__unicode__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 47,
+   "credits": 6785.0
+  },
+  {
+   "unit": "method:NavigableString.__str__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 7181.0
+  },
+  {
+   "unit": "method:CData.__str__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 7576.0
+  },
+  {
+   "unit": "method:ProcessingInstruction.__str__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 7968.0
+  },
+  {
+   "unit": "method:Comment.__str__",
+   "attempt": 0,
+   "status": "import_error",
+   "detail": "NameError: name 'DEFAULT_OUTPUT_ENCODING' is not defined",
+   "code_chars": 121,
+   "credits": 8153.0
+  },
+  {
+   "unit": "method:Comment.__str__",
+   "attempt": 1,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 8545.0
+  },
+  {
+   "unit": "method:Declaration.__str__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 8936.0
+  },
+  {
+   "unit": "method:Tag._convertEntities",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 942,
+   "credits": 9071.0
+  },
+  {
+   "unit": "method:Tag.__init__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 1198,
+   "credits": 9271.0
+  },
+  {
+   "unit": "method:Tag.getString",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 156,
+   "credits": 9337.0
+  },
+  {
+   "unit": "method:Tag.setString",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 137,
+   "credits": 9398.0
+  },
+  {
+   "unit": "method:Tag.getText",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 410,
+   "credits": 9467.0
+  },
+  {
+   "unit": "method:Tag.get",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 237,
+   "credits": 9518.0
+  },
+  {
+   "unit": "method:Tag.clear",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 119,
+   "credits": 9576.0
+  },
+  {
+   "unit": "method:Tag.index",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 191,
+   "credits": 9620.0
+  },
+  {
+   "unit": "method:Tag.has_key",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 64,
+   "credits": 9660.0
+  },
+  {
+   "unit": "method:Tag.__getitem__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 194,
+   "credits": 9707.0
+  },
+  {
+   "unit": "method:Tag.__iter__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 113,
+   "credits": 9749.0
+  },
+  {
+   "unit": "method:Tag.__len__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 121,
+   "credits": 9783.0
+  },
+  {
+   "unit": "method:Tag.__contains__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 60,
+   "credits": 9821.0
+  },
+  {
+   "unit": "method:Tag.__nonzero__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 95,
+   "credits": 9858.0
+  },
+  {
+   "unit": "method:Tag.__setitem__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 471,
+   "credits": 9920.0
+  },
+  {
+   "unit": "method:Tag.__delitem__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 417,
+   "credits": 10089.0
+  },
+  {
+   "unit": "method:Tag.__call__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 255,
+   "credits": 10137.0
+  },
+  {
+   "unit": "method:Tag.__getattr__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 340,
+   "credits": 10275.0
+  },
+  {
+   "unit": "method:Tag.__eq__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 715,
+   "credits": 10349.0
+  },
+  {
+   "unit": "method:Tag.__ne__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 162,
+   "credits": 10397.0
+  },
+  {
+   "unit": "method:Tag.__repr__",
+   "attempt": 0,
+   "status": "import_error",
+   "detail": "NameError: name 'DEFAULT_OUTPUT_ENCODING' is not defined",
+   "code_chars": 135,
+   "credits": 10530.0
+  },
+  {
+   "unit": "method:Tag.__repr__",
+   "attempt": 1,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 10932.0
+  },
+  {
+   "unit": "method:Tag.__unicode__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 11331.0
+  },
+  {
+   "unit": "method:Tag.__str__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 11744.0
+  },
+  {
+   "unit": "method:Tag.decompose",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 494,
+   "credits": 11814.0
+  },
+  {
+   "unit": "method:Tag.prettify",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 12209.0
+  },
+  {
+   "unit": "method:Tag.renderContents",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 12608.0
+  },
+  {
+   "unit": "method:Tag.find",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 314,
+   "credits": 12668.0
+  },
+  {
+   "unit": "method:Tag.findAll",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 783,
+   "credits": 12794.0
+  },
+  {
+   "unit": "method:Tag.fetchText",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 132,
+   "credits": 12839.0
+  },
+  {
+   "unit": "method:Tag.firstText",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 104,
+   "credits": 12906.0
+  },
+  {
+   "unit": "method:Tag._getAttrMap",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 316,
+   "credits": 13051.0
+  },
+  {
+   "unit": "method:Tag.childGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 110,
+   "credits": 13086.0
+  },
+  {
+   "unit": "method:Tag.recursiveChildGenerator",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 274,
+   "credits": 13154.0
+  },
+  {
+   "unit": "method:ResultSet.__init__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 82,
+   "credits": 13299.0
+  },
+  {
+   "unit": "method:SoupStrainer.__init__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 368,
+   "credits": 13374.0
+  },
+  {
+   "unit": "method:SoupStrainer.__str__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 141,
+   "credits": 13557.0
+  },
+  {
+   "unit": "method:SoupStrainer.searchTag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 1478,
+   "credits": 13670.0
+  },
+  {
+   "unit": "method:SoupStrainer.search",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 14078.0
+  },
+  {
+   "unit": "method:SoupStrainer._matches",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 14483.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.__init__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 14899.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.convert_charref",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 299,
+   "credits": 15028.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup._feed",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 15431.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.__getattr__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 15829.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.isSelfClosingTag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 252,
+   "credits": 15873.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.reset",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 236,
+   "credits": 16083.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.popTag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 141,
+   "credits": 16148.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.pushTag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 211,
+   "credits": 16206.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.endData",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 959,
+   "credits": 16301.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup._popToTag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 765,
+   "credits": 16379.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup._smartPop",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 1959,
+   "credits": 16529.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.unknown_starttag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 918,
+   "credits": 16723.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.unknown_endtag",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 478,
+   "credits": 16800.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.handle_data",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 66,
+   "credits": 16848.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup._toStringSubclass",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 223,
+   "credits": 16907.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.handle_pi",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 366,
+   "credits": 16980.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.handle_comment",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 123,
+   "credits": 17020.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.handle_charref",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 221,
+   "credits": 17085.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.handle_entityref",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 2038,
+   "credits": 17209.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.handle_decl",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 141,
+   "credits": 17259.0
+  },
+  {
+   "unit": "method:BeautifulStoneSoup.parse_declaration",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 17663.0
+  },
+  {
+   "unit": "method:BeautifulSoup.__init__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 226,
+   "credits": 17746.0
+  },
+  {
+   "unit": "method:BeautifulSoup.start_meta",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 2217,
+   "credits": 17980.0
+  },
+  {
+   "unit": "method:UnicodeDammit.__init__",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 18387.0
+  },
+  {
+   "unit": "method:UnicodeDammit._subMSChar",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 306,
+   "credits": 18575.0
+  },
+  {
+   "unit": "method:UnicodeDammit._convertFrom",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 18981.0
+  },
+  {
+   "unit": "method:UnicodeDammit._toUnicode",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 859,
+   "credits": 19153.0
+  },
+  {
+   "unit": "method:UnicodeDammit._detectEncoding",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 19585.0
+  },
+  {
+   "unit": "method:UnicodeDammit.find_codec",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 274,
+   "credits": 19721.0
+  },
+  {
+   "unit": "method:UnicodeDammit._codec",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 242,
+   "credits": 19936.0
+  },
+  {
+   "unit": "method:UnicodeDammit._ebcdic_to_ascii",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 1517,
+   "credits": 20350.0
+  },
+  {
+   "unit": "func:_match_css_class",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 126,
+   "credits": 20590.0
+  },
+  {
+   "unit": "func:buildTagMap",
+   "attempt": 0,
+   "status": "passed",
+   "detail": "fails 68->68",
+   "code_chars": 0,
+   "credits": 20999.0
+  }
+ ],
+ "started": 1796612314.8732471,
+ "credits_total": 20999.0,
+ "control": false,
+ "finished": 1796613712.9612055
+}
